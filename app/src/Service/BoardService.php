@@ -39,9 +39,7 @@ final class BoardService
             ]);
         }
 
-        // Блокируем доску на время операции с колонками.
-        // Это не позволяет двум запросам одновременно
-        // изменить порядок колонок одной доски.
+       
         return (new Board())->getConnection()->transaction(
             function () use ($action, $userId, $input) {
                 $board = Board::query()

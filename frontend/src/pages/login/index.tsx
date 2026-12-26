@@ -6,7 +6,7 @@ export function LoginPage() {
   const { user } = useAuth()
   const navigate = useNavigate()
 
-  // Уже авторизован — на главную
+  
   if (user) {
     return <Navigate to="/" replace />
   }

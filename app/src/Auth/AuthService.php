@@ -29,7 +29,7 @@ final class AuthService
                 'password_hash' => password_hash($password, PASSWORD_DEFAULT),
             ]);
         } catch (QueryException $e) {
-            // Уникальный индекс в PostgreSQL защищает от одновременных регистраций.
+            
             if (($e->errorInfo[0] ?? '') === '23505') {
                 return RequestResponse::fail('Регистрация не выполнена', ['email' => 'Этот email уже зарегистрирован']);
             }

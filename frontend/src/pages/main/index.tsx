@@ -76,9 +76,9 @@ function getColor(color: string | null): string {
   return '#E2E8F0'
 }
 
-// ========================================
+
 // ГЛАВНАЯ СТРАНИЦА
-// ========================================
+
 
 export function MainPage() {
   const { user } = useAuth()

@@ -2,9 +2,7 @@ import type { User } from '../../types'
 import { request } from './api'
 import type { ApiSuccess } from './types'
 
-/**
- * Получаем пользователя из ответа API
- */
+
 function pickUser(data: ApiSuccess<User>): User {
   return {
     user_id: data.user_id,

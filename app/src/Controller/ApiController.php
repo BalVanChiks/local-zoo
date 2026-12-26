@@ -82,7 +82,7 @@ final class ApiController extends AbstractController
         $input = $this->input();
         $auth = new AuthService();
 
-        // В форме преподавателя нет повторного пароля.
+        
         $input['password_confirmation'] =
             $input['password'] ?? null;
 
